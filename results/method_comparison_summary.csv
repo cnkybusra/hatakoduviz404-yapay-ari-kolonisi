@@ -1,0 +1,5 @@
+method,runs,best,worst,mean,std,mean_gap,mean_time
+En Yakin Komsu,10,25943,28339,27077.7,866.72,27.23,0.0002
+En Yakin Komsu + 2-opt,10,22026,23239,22593.4,384.38,6.16,0.0023
+Genetik Algoritma,10,22412,24228,22988.8,695.37,8.02,3.2963
+Yapay Ari Kolonisi (ABC),10,21946,22858,22492.1,298.7,5.69,2.9835
